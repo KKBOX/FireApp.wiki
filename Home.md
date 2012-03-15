@@ -1,3 +1,5 @@
 Welcome to the FireApp wiki!
 
-[[HTTPServlet Handler Example]]
+- [[HTTPServlet Handler Example]]
+- [[CHANGELOG]]
+- [[FAQ]]
