@@ -1,4 +1,50 @@
+# FAQ
+
 ### Where did the name "Fire" come from?
 
 It is the nickname of our awesome visual designer, @underfire.
 
+### What is the difference between Compass.app and Fire.app?
+
+Since Compass is not a markup framework, we decide not to add features like HAML/ERB support into our Compass.app.
+
+* HAML/ERB/Markdown support
+* Layouts, partials and helpers
+* Build project
+* ...and still more to come
+
+### How do I get this application?
+
+* Buy it from from http://compass.handlino.com/ (30% sales to UMDF). Once you bought it, We will send an email with download links to **your PayPal's email address**. You will also get 1.x updates for free. If you have any problem, please contact us @handlino on twitter or naimu@handlino.com.
+* Build it yourself.
+
+### Can I use other compass extension?
+
+Yes. Please check [[Use Compass Extensions]] section.
+
+### Can I use my own rubygems?
+
+Yes. You can specify the gem path in preferences. Compass.app will try to load it in JRuby (so native gems will not work).
+
+You have to install these gems to make it work:
+
+* HAML
+* Sass
+* Compass
+* ...
+
+### How do I remove the line comment in CSS?
+
+You can choose "Change Sass Options...", and uncheck the "Line Comment" option.
+
+### How do I generate compressed CSS?
+
+You can choose "Change Sass Options...", and check the "compressed" option.
+
+### You have a built-in web server. What web server do you use?
+
+Fire.app has included WEBrick, a tiny web server and good for development & testing purpose.
+
+### Can I use Fire.app to watch multiple projects at the same time?
+
+No.
