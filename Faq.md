@@ -15,7 +15,7 @@ Since Compass is not a markup framework, we decide not to add features like HAML
 
 ### How do I get this application?
 
-* Buy it from from http://compass.handlino.com/ (30% sales to UMDF). Once you bought it, We will send an email with download links to **your PayPal's email address**. You will also get 1.x updates for free. If you have any problem, please contact us @handlino on twitter or naimu@handlino.com.
+* Buy it from from http://fireapp.handlino.com/ (10% sales to UMDF). Once you bought it, We will send an email with download links to **your PayPal's email address**. You will also get 1.x updates for free. If you have any problem, please contact us @handlino on twitter or naimu@handlino.com.
 * Build it yourself.
 
 ### Can I use other compass extension?
