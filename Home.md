@@ -1,6 +1,6 @@
 # Fire.app
 
-[Fire.app][fireapp] is a **menubar only app** for dead easy HTML prototyping.
+[Fire.app][fireapp] is a **menubar only app** for dead easy HTML prototyping. It supports Sass/Compass, Haml, ERB, Markdown, CoffeeScript, and more.
 
 Fire.app is written in **Java (JRuby)**, and works in mac, linux and pc.
 
