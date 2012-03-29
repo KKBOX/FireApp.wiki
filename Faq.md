@@ -6,9 +6,11 @@ It is the nickname of our awesome visual designer, @underfire.
 
 ### What is the difference between Compass.app and Fire.app?
 
-Compass.app works with all application types because it doesn't make any assumptions for how you are writing your markup. Fire.app is for users who want the ease of Compass.app without the overhead of using a web framework:
+Compass.app works with all application types because it doesn't make any assumptions for how you are writing your markup. Fire.app is for users who want the ease of Compass.app without the overhead of using a web framework or setting up web server. Fire.app comes with:
 
+* Sass/Compass support
 * HAML/ERB/Markdown support
+* CoffeeScript support
 * Layouts, partials and helpers
 * Build project
 * ...and still more to come
