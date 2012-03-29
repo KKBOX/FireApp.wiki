@@ -6,7 +6,7 @@ It is the nickname of our awesome visual designer, @underfire.
 
 ### What is the difference between Compass.app and Fire.app?
 
-Since Compass is not a markup framework, we decide not to add features like HAML/ERB support into our Compass.app.
+Compass.app works with all application types because it doesn't make any assumptions for how you are writing your markup. Fire.app is for users who want the ease of Compass.app without the overhead of using a web framework:
 
 * HAML/ERB/Markdown support
 * Layouts, partials and helpers
