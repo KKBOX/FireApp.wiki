@@ -1,0 +1,1 @@
+Fire.app provides some HTML template languages like ERB, Haml and Markdown. If you do not want to use them, you can ignore this section.
