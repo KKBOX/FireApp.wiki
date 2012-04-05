@@ -39,3 +39,8 @@ Now the project folder looks like this:
       - .sass-cache/   // The hidden sass cache folder. Do not touch it.
       - config.rb      // Compass setting. Do not remove it.
 
+You can write Sass/ERB/Haml/Markdown/CoffeeScript now.
+
+## Sample Project
+
+Fire.app has so many features, so we make a [sample project](https://github.com/handlino/fire-app-sample-project) to demonstrate its ability. 
