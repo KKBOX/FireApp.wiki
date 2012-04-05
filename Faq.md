@@ -37,11 +37,7 @@ Yes. Please check [[Use Compass Extensions]] section.
 
 Yes. You can specify the gem path in preferences. Compass.app will try to load it in JRuby (so native gems will not work).
 
-You have to install these gems to make it work:
-
-* HAML
-* Sass
-* Compass
+Fire.app requires [these gems](https://github.com/handlino/FireApp/tree/master/lib/ruby/common) and sass/compass.
 
 ### How do I remove the line comment in CSS?
 
