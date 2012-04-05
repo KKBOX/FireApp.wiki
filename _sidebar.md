@@ -9,4 +9,5 @@
 - [[CoffeeScript]]
 - [[Custom Handlers]]
 - [[Build Project]]
+- [[Deploy To Heroku]]
 - [[FAQ]]
