@@ -24,6 +24,10 @@ Fire.app is **GPLv2 licensed** because we love open source so much. The source c
 
 There is no need to **install** Fire.app. You can just unzip and put it anywhere. You can even use Dropbox to sync between computers.
 
+## Sample Project
+
+Fire.app has so many features, so we make a [sample project](https://github.com/handlino/fire-app-sample-project) to demonstrate its ability. 
+
 ## Build Your Own
 
 If you want to build your own copy, you will need [JRuby](http://jruby.org/) and [rawr](http://rawr.rubyforge.org/).
