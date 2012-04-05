@@ -3,7 +3,6 @@
 - [[Home]]
 - [[Getting Started]]
 - [[Preferences]]
-- [[Sass and Compass]]
 - [[Use Compass Extensions]]
 - [[Templates, Layouts, and Partials]]
 - [[Template Helpers]]
