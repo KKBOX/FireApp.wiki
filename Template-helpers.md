@@ -2,6 +2,8 @@
 
 You can create a file named `view_helpers.rb`. The idea is borrowed from [Serve](http://get-serve.com/) and [Middleman](http://middlemanapp.com/).
 
+There are some built-in helpers:
+
 * html_escape, h
 * json_escape, j
 * content_for
