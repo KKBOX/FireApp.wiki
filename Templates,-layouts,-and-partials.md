@@ -1,4 +1,6 @@
-Fire.app provides HTML template languages like ERB, Haml and Markdown. **If you do not want to use them, you can ignore this section.**
+Fire.app provides HTML template languages like ERB, Haml and Markdown.
+
+**If you do not want to use them, you can ignore this section.**
 
 ## Why should I use HTML template languages like ERB or Haml?
 
@@ -8,33 +10,36 @@ Fire.app provides HTML template languages like ERB, Haml and Markdown. **If you 
 
 2. You can use [[template helpers]].
 
-3. You can use Ruby code.
+3. You can use Ruby code like `10.times` to code faster.
 
-    You can use ruby code to make prototype faster. For example, if you want a `<ul>` list with 10 `li`s:
+## How to use ERB/Haml in Fire.app
 
-    <ul>
-        <% 10.times do |x| %>
-        <li><%= x+1 %>: Loren Ipsum</li>
-        <% end %>
-    </ul>
+### Page Template
 
-## How to
-
-### Page
-
-If you name a file `PATH/TO/FILENAME.html.erb`, and open `http://127.0.0.1:24681/PATH/TO/FILENAME.html`, you will get compiled ERB output. If you name it `FILENAME.haml.erb`, it will use Haml.
+If you name a file `PATH/TO/FILENAME.html.erb`, and open `http://127.0.0.1:24681/PATH/TO/FILENAME.html`, you will get compiled ERB output. If you name it `FILENAME.haml.erb`, it will use Haml template engine.
 
 ### Layout
 
 There are two ways to use layout:
 
-1. put _layout.html.erb or _layout.haml.erb in the folder (or parent folder)
-2. use specific layout file
+1. put `_layout.html.erb` or `_layout.haml.erb` in the folder (or the parent folder)
+2. use specific layout file.
 
+`_layout.html.erb` file may look like this:
 
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <meta charset="utf-8">
+            <title>Site Title</title>
+            <link href="/stylesheets/style.css" rel="stylesheet">
+        </head>
+        <body>
+            <div class="container">
+                <div class="header"></div>
+                <%= yield %>
+                <div class="footer"></div>
+            </div>
+        </body>
+    </html>
 
-## References
-
-* ERB
-* Haml
-* Markdown
