@@ -22,7 +22,7 @@ Because we like our own dog food.
 ### How do I get this application?
 
 * Buy it from from http://fireapp.handlino.com/ (10% sales to UMDF). Once you bought it, We will send an email with download links to **your PayPal's email address**. You will also get 1.x updates for free. If you have any problem, please contact us @handlino on twitter or naimu@handlino.com.
-* If you have contributed to the following open source projects in any form (maintainer/extension author/others), please mail us to get a free copy:
+* If you have contributed to the following open source projects in any form (maintainer/extension author/others), you can mail/tweet us to get a free copy:
   * [Sass](http://sass-lang.com/)
   * [Compass](http://compass-style.org/)
   * [Middleman](http://middlemanapp.com/)
@@ -42,7 +42,6 @@ You have to install these gems to make it work:
 * HAML
 * Sass
 * Compass
-* ...
 
 ### How do I remove the line comment in CSS?
 
