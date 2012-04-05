@@ -12,7 +12,7 @@ Fire.app provides HTML template languages like ERB, Haml and Markdown.
 
 3. You can use Ruby code.
 
-You can use ruby code to make prototype faster. For example, if you want a `<ul>` list with 10 `li`s:
+    You can use ruby code to make prototype faster. For example, if you want a `<ul>` list with 10 `li`s:
 
     <ul>
         <% 10.times do |x| %>
