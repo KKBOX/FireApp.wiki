@@ -5,6 +5,6 @@ A Fire.app project is compatible to [serve](http://get-serve.com/) project. If y
 3. run `bundle install`.
 4. run `heroku create -s cedar`. get the name of your app name
 5. `git init`
-6. git remote add heroku git@heroku.account_name:app_name.git
+6. `git remote add heroku git@heroku.account_name:app_name.git`
 7. git commit your project.
 8. run `git push heruko master`.
