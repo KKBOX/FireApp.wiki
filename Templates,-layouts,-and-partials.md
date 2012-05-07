@@ -16,13 +16,13 @@ Fire.app provides HTML template languages like ERB, Haml and Markdown.
 
 ### Page Template
 
-If you name a file `PATH/TO/FILENAME.html.erb`, and open `http://127.0.0.1:24681/PATH/TO/FILENAME.html`, you will get compiled ERB output. If you name it `FILENAME.haml.erb`, it will use Haml template engine.
+If you name a file `PATH/TO/FILENAME.html.erb`, and open `http://127.0.0.1:24681/PATH/TO/FILENAME.html`, you will get compiled ERB output. If you name it `FILENAME.html.haml`, it will use Haml template engine.
 
 ### Layout
 
 There are two ways to use layout:
 
-1. put `_layout.html.erb` or `_layout.haml.erb` in the folder (or the parent folder)
+1. put `_layout.html.erb` or `_layout.html.haml` in the folder (or the parent folder)
 2. use specific layout file.
 
 `_layout.html.erb` file may look like this:
