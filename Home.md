@@ -53,8 +53,12 @@ or [rbenv](https://github.com/sstephenson/rbenv):
 
 #### rawr
 
-Install rawr gem using [bundler](http://gembundler.com):
+    gem install rawr;
 
+or installing it using [bundler](http://gembundler.com):
+
+    echo "source :rubygems" > Gemfile;
+    echo "gem 'rawr'"      >> Gemfile;
     gem install bundler;
     bundle install;
 
