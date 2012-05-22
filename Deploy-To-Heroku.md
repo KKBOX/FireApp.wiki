@@ -7,4 +7,4 @@ A Fire.app project is compatible to [serve](http://get-serve.com/) project. If y
 5. `git init`
 6. `git remote add heroku git@heroku.account_name:app_name.git`
 7. git commit your project.
-8. run `git push heruko master`.
+8. run `git push heroku master`.
