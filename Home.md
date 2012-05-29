@@ -26,7 +26,7 @@ There is no need to **install** Fire.app. You can just unzip and put it anywhere
 
 ## Sample Project
 
-Fire.app has so many features, so we make a [sample project](https://github.com/handlino/fire-app-sample-project) to demonstrate its ability. 
+Fire.app has so many features, so we make a [beginner project](https://github.com/handlino/fireapp-beginner-example) to demonstrate its ability. You may also want to check our [advanced project](https://github.com/handlino/fire-app-sample-project).
 
 ## Build Your Own
 
