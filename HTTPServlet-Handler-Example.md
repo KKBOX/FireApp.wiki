@@ -1,3 +1,32 @@
+## Above Fire.app 1.2
+
+1. put [this file](https://gist.github.com/2943448) to `compass_project_path/http_servlet_handler.rb`
+1. create `something.html.php`, write some php code
+1. open `http://127.0.0.1:24680/something.php` you will see the page
+
+```
+class PHPHandler 
+  def initialize(app)  
+    @app = app  
+  end  
+
+  def call(env) 
+    if env["PATH_INFO"] =~ /\.php$/
+      php_path =  env["PATH_INFO"][1..-1]
+      body = %x{php #{php_path}}
+      [200, {"Content-Type" => "text/html"}, body]
+    else
+      status, headers, body = @app.call(env)
+      [status, headers, body]
+    end 
+  end  
+end
+
+use PHPHandler
+```
+
+## Before Fire.app 1.2
+
 1. put [this file](https://gist.github.com/1873755) to `compass_project_path/http_servlet_handler.rb`
 1. create `something.html.php`, write some php code
 1. open `http://127.0.0.1:24680/something.html` you will see the page
