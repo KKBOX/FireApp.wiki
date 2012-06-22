@@ -1,5 +1,8 @@
 LATEST:
 
+* [UPDATE] Fire.app compiles CoffeeScript files into static JavaScript files just like Sass to CSS. In our previous version, it generates dynamically like ERB.
+* 
+
 1.1 - 2012-4-26
 
 * [ADD] Fire.app will open project folder when creating a new project
