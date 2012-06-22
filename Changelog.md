@@ -5,7 +5,7 @@ LATEST:
 * [FIXES] CSS path in HTML5 Boilerplate template #23
 * [UPDATE] change markdown library, use kramdown
 * [UPDATE] upgrade bootstrap-sass 
-* [UPDATE] support fire_build_path 
+* [UPDATE] support fireapp_build_path 
 * [UPDATE] support build_ignore.txt
 * [UPDATE] use rack & serve 
  
