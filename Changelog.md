@@ -1,7 +1,8 @@
 LATEST:
 
-* [UPDATE] Fire.app compiles CoffeeScript files into static JavaScript files just like Sass to CSS. In our previous version, it generates dynamically like ERB.
-* 
+* [UPDATE] Fire.app compiles CoffeeScript files into static JavaScript files just like Sass to CSS. In our previous version, it generates dynamically like ERB. #20, #26
+* [FIXES] Changing port numbers in preference may crash or set wrong value #14, #17, #18
+* [FIXES] CSS path in HTML5 Boilerplate template #23
 
 1.1 - 2012-4-26
 
