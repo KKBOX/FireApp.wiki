@@ -1,14 +1,15 @@
 LATEST:
 
+1.2 - 2012-6-25
+
 * [FIXES] Changing port numbers in preference may crash or set wrong value [#14](https://github.com/handlino/FireApp/issues/14), [#17](https://github.com/handlino/FireApp/issues/17), [#18](https://github.com/handlino/FireApp/issues/18)
 * [FIXES] CSS path in HTML5 Boilerplate template [#23](https://github.com/handlino/FireApp/issues/23)
-* [ADD] Fire.app can build project to a fixed path with `fireapp_build_path` option [#21](https://github.com/handlino/FireApp/issues/21)
-* [ADD] When Fire.app build project, it will not copy files like `config.rb`, `fire_app_log.txt`, etc. If you want to change the ignore list
+* [ADD] Fire.app can build project to a fixed path with `fireapp_build_path` option [#21](https://github.com/handlino/FireApp/issues/21). Please check [[build project]] doc.
+* [UPDATE] When Fire.app build project, it does not copy files like `config.rb`, `fire_app_log.txt`, etc. If you want to change the ignore list, you can add a `build_ignore.txt` file in your project folder. please check [[build project]] doc.
 * [UPDATE] Fire.app compiles CoffeeScript files into static JavaScript files just like Sass to CSS. In our previous version, it generates dynamically like ERB. [#20](https://github.com/handlino/FireApp/issues/20), [#26](https://github.com/handlino/FireApp/issues/26)
-* [UPDATE] change markdown library to [kramdown](http://kramdown.rubyforge.org/)
-* [UPDATE] upgrade bootstrap-sass compass extension
-* [UPDATE] support build_ignore.txt
-* [UPDATE] use rack & serve 
+* [UPDATE] Markdown library to [kramdown](http://kramdown.rubyforge.org/)
+* [UPDATE] bootstrap-sass compass extension
+* [UPDATE] Fire.app use Rack and Serve now
  
 1.1 - 2012-4-26
 
