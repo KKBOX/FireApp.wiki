@@ -7,6 +7,8 @@ Fire.app 1.2 has some fundamental changes:
 1. It compiles CoffeeScript files into static JavaScript files just like Sass to CSS.
 2. Fire.app uses [Serve](http://get-serve.com/) and Rack middleware instead of our own hack.
 
+Full changes:
+
 * [FIXES] Changing port numbers in preference may crash or set wrong value [#14](https://github.com/handlino/FireApp/issues/14), [#17](https://github.com/handlino/FireApp/issues/17), [#18](https://github.com/handlino/FireApp/issues/18)
 * [FIXES] CSS path in HTML5 Boilerplate template [#23](https://github.com/handlino/FireApp/issues/23)
 * [ADD] Fire.app can build project to a fixed path with `fireapp_build_path` option [#21](https://github.com/handlino/FireApp/issues/21). Please check [[build project]] doc.
