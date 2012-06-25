@@ -13,6 +13,7 @@ Full changes:
 * [UPDATE] When Fire.app build project, it does not copy files like `config.rb`, `fire_app_log.txt`, etc. If you want to change the ignore list, you can add a `build_ignore.txt` file in your project folder. please check [[build project]] doc.
 * [UPDATE] Fire.app compiles CoffeeScript files into static JavaScript files just like Sass to CSS. In our previous version, it compiles CoffeeScript files dynamically just like ERB. [#20](https://github.com/handlino/FireApp/issues/20), [#26](https://github.com/handlino/FireApp/issues/26)
 * [UPDATE] Markdown library to [kramdown](http://kramdown.rubyforge.org/)
+* [UPDATE] Use Sass 3.1.19, Compass 0.12.2
 * [UPDATE] bootstrap-sass compass extension
 * [UPDATE] Fire.app use Rack and Serve now
 * [FIXES] Changing port numbers in preference may crash or set wrong value [#14](https://github.com/handlino/FireApp/issues/14), [#17](https://github.com/handlino/FireApp/issues/17), [#18](https://github.com/handlino/FireApp/issues/18)
