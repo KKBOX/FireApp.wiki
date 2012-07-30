@@ -55,6 +55,22 @@ or [rbenv](https://github.com/sstephenson/rbenv):
 
     gem install rawr;
 
+#### rawr, newer versions
+
+    gem install rawr --source http://gems.neurogami.com
+
+Also, change Rakefile:2 and Rakefile:3
+
+from:
+  
+    require 'app_bundler'
+    require 'exe_bundler'
+
+to:
+
+    require 'rawr/app_bundler'
+    require 'rawr/exe_bundler'
+
 or installing it using [bundler](http://gembundler.com):
 
     echo "source :rubygems" > Gemfile;
