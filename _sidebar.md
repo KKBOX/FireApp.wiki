@@ -4,6 +4,7 @@
 - [[Getting Started]]
 - [[Preferences]]
 - [[Use Compass Extensions]]
+  - [[Install Susy or Zurb Foundation]]
 - [[Templates, Layouts, and Partials]]
 - [[Template Helpers]]
 - [[CoffeeScript]]
