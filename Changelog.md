@@ -1,5 +1,11 @@
 ### LATEST:
 
+### 1.3: 2012-07-31
+
+* [ADD] Built-in Sass/Compass prerelease version (Sass 3.2 + Compass 0.13) support
+* [ADD] User can choose "Open in 32bit mode" in OS X
+* [UPDATE] Use Sass 3.1.20
+
 ### 1.2 - 2012-6-25
 
 Fire.app 1.2 has some fundamental changes:
