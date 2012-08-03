@@ -54,3 +54,26 @@ Fire.app has included WEBrick, a tiny web server and good for development & test
 ### Can I use Fire.app to watch multiple projects at the same time?
 
 No.
+
+### How to use Fire.app on Ubuntu 11.10
+
+Thank @bueltge https://github.com/handlino/CompassApp/issues/43#issuecomment-3302799
+
+* Install configuratuin editor: `sudo apt-get install dconf-tools`.
+* Start this editor: `dconf-editor`.
+* Go to: desktop &rarr; unity &rarr; panel.
+* Remove all entries to `['all']`or create an whitelist with your apps. Ex: `['JavaEmbeddedFrame', 'Wine', 'Skype', 'hp-systray', 'scp-dbus-service']`.
+* Restart unity by pressing `Alt` + `F2` and entering: `unity --replace` If you run this from a normal terminal Unity will break when you close that terminal forcing a restart.
+
+### How to use Fire.app on Ubuntu 12.04?
+
+Pretty much the opposite of how you make it work in 11.10
+
+* Install configuration editor `gsettings` with: `sudo apt-get install dconf-tools`
+* Whitelist all applications with by running the following command in a terminal: `gsettings set com.canonical.Unity.Panel systray-whitelist "['all']"`
+* Double check that it applied correctly, `gsettings get com.canonical.Unity.Panel systray-whitelist` should spit out `['all']`
+* Restart unity by pressing `Alt` + `F2` and entering: `unity --replace` If you run this from a normal terminal Unity will break when you close that terminal forcing a restart.
+
+### How to use Susy or Zurb Foundation with Fire.app?
+
+Please check [[Install Susy or Zurb Foundation]].
