@@ -1,4 +1,4 @@
-Compass.app v1.17 has built-in Sass/Compass prerelease version support.
+Fire.app v1.3 has built-in Sass/Compass prerelease version support.
 
 ### 1. Choose "Beta" Compass version in preference panel
 
