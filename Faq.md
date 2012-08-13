@@ -77,3 +77,18 @@ Pretty much the opposite of how you make it work in 11.10
 ### How to use Susy or Zurb Foundation with Fire.app?
 
 Please check [[Install Susy or Zurb Foundation]].
+
+### Fire.app says it is watching on the project, but does not compile Sass files when modified.
+
+
+Some people have encountered similar issue in OS X 10.8. It is because of this Compass issue ticket:
+
+    https://github.com/chriseppstein/compass/issues/732
+
+But others people are ok without any issue. You can solve this problem temporarily by:
+
+1. Right click Fire.app app icon, choose "Show Package Contents", and remove this folder:
+
+    "Contents/Resources/ruby/jruby/rb-fsevent-0.9.1-tka-patched"
+
+2. Restart Fire.app. It will not rely on OS level file event to watch files.
