@@ -6,7 +6,7 @@
 * [ADD] built-in [Zurb Foundation](http://foundation.zurb.com/) support
 * [UPDATE] Use polling instead of OS level fsevent to detect file changes in OS X 10.8.
   * It is not very reliable in OS X 10.8, and some people can not use "watch" function successfully. It is related to [Compass issue #732](https://github.com/chriseppstein/compass/issues/732).
-    * If you want to use OS level fsevent, please add `force_enable_fsevent: true` in `~/.fire-app/config/config` manually.
+    * If you want to use OS level fsevent, please add `force_enable_fsevent: true` in `~/.fire-app/config` manually.
 * [UPDATE] Use Sass 3.2.1. Also removed Sass 3.1.x support
 * [UPDATE] Use haml 3.1.7
 * [UPDATE] Use chunky_png 1.2.6
