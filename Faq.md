@@ -88,6 +88,6 @@ But others people are ok without any issue. You can solve this problem temporari
 
 2. Restart Fire.app. It will not rely on OS level file event to watch files.
 
-In Fire.app v1.4, we will disable the OS level file event by default. If you want to re-enable it, please add this line manually in `~/.fire-app/config/config`:
+In Fire.app v1.4, we will disable the OS level file event by default. If you want to re-enable it, please add this line manually in `~/.fire-app/config`:
 
     force_enable_fsevent: true
