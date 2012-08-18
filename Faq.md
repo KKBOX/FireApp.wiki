@@ -15,10 +15,6 @@ Compass.app works with all application types because it doesn't make any assumpt
 * Build project
 * ...and still more to come
 
-### Why don't you just make a Serve.app or Middleman.app?
-
-Because we like our own dog food.
-
 ### How do I get this application?
 
 * Buy it from from http://fireapp.handlino.com/ (10% sales to UMDF). Once you bought it, We will send an email with download links to **your PayPal's email address**. You will also get 1.x updates for free. If you have any problem, please contact us @handlino on twitter or naimu@handlino.com.
