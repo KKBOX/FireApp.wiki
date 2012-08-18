@@ -76,7 +76,7 @@ Please check [[Install Susy or Zurb Foundation]].
 
 ### Fire.app says it is watching on the project, but does not compile Sass files when modified.
 
-Some people have encountered similar issue in OS X 10.8. It is because of this Compass issue ticket:
+Before Fire.app v1.4, some people have encountered similar issue in OS X 10.8. It is because of this Compass issue ticket:
 
     https://github.com/chriseppstein/compass/issues/732
 
@@ -88,6 +88,6 @@ But others people are ok without any issue. You can solve this problem temporari
 
 2. Restart Fire.app. It will not rely on OS level file event to watch files.
 
-In Fire.app 1.4, we will disable the OS level file event by default. If you want to re-enable it, please add this line manually in `~/.fire-app/config/config`:
+In Fire.app v1.4, we will disable the OS level file event by default. If you want to re-enable it, please add this line manually in `~/.fire-app/config/config`:
 
     force_enable_fsevent: true
