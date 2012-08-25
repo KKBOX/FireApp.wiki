@@ -51,30 +51,8 @@ or [rbenv](https://github.com/sstephenson/rbenv):
     rbenv-install jruby-1.6.7;
     ruby --version;
 
-#### rawr
+#### bundler
 
-    gem install rawr;
-
-#### rawr, newer versions
-
-    gem install rawr --source http://gems.neurogami.com
-
-Also, change Rakefile:2 and Rakefile:3
-
-from:
-  
-    require 'app_bundler'
-    require 'exe_bundler'
-
-to:
-
-    require 'rawr/app_bundler'
-    require 'rawr/exe_bundler'
-
-or installing it using [bundler](http://gembundler.com):
-
-    echo "source :rubygems" > Gemfile;
-    echo "gem 'rawr'"      >> Gemfile;
     gem install bundler;
     bundle install;
 
@@ -84,7 +62,6 @@ or installing it using [bundler](http://gembundler.com):
     rake -T;
 
     # Compile it, generate th FireApp.app:
-    rake rawr:compile;
     rake rawr:bundle:app;
 
     # Drag to Applications folder.
@@ -110,9 +87,10 @@ or [rbenv](https://github.com/sstephenson/rbenv):
     ruby --version;
 
 
-#### rawr
+#### bundler
 
-    jruby -S gem install rawr;
+    gem install bundler;
+    bundle install;
 
 #### Build it
 
@@ -120,8 +98,7 @@ or [rbenv](https://github.com/sstephenson/rbenv):
     jruby -S rake -T;
 
     # Compile it, generate th FireApp.app:
-    jruby -S rake rawr:compile;
-    jruby -S rake rawr:bundle:app;
+    jruby -S rake rawr:bundle:linux;
 
     # Drag to Applications folder.
     cd package/jar/
