@@ -4,11 +4,6 @@
 
 Fire.app is written in **Java (JRuby)**, and works in mac, linux and pc.
 
-## Fork information
-
-Add yuicompressor wrapper in exsample project.
-You can call yuicompressor with Template Helper.
-
 
 ## System Requirement
 
