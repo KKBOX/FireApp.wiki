@@ -77,11 +77,11 @@
 
 ###指定想套用的layout檔案
 
-當網站中有少數無法套用制式layout的例外頁面時，可以使用方法2來指定該頁面欲套用的layout檔案。方法是建立一個相對應的layout設定檔來指定想套用的layout，舉例來說在網站的根目錄有一個`contact.html.erb`想套用的layout是`/special_layouts/special_layout.html.erb`，那麼就要在`contact.html.erb`所在的資料夾建立一個新檔案，檔名對應於`contact.html.erb`必須是`contact.html.layout`，這個檔案便是`contact.html.erb`專用的設定檔，只要在檔案中寫這一行：
+當網站中有少數無法套用制式layout的例外頁面時，可以使用方法2來指定該頁面欲套用的layout檔案。方法是建立一個相對應的layout設定檔來指定想套用的layout，舉例來說在網站的根目錄有一個`contact.html.erb`想套用的layout是`/special_layouts/_special_layout.html.erb`，那麼就要在`contact.html.erb`所在的資料夾建立一個新檔案，檔名對應於`contact.html.erb`必須是`contact.html.layout`，這個檔案便是`contact.html.erb`專用的設定檔，只要在檔案中寫這一行：
 
-    special_layouts/special_layout.html.erb
+    special_layouts/_special_layout.html.erb
 
-`contact.html.erb`便會使用`/special_layouts/special_layout.html.erb`這個檔案做為套用的layout了。
+`contact.html.erb`便會使用`/special_layouts/_special_layout.html.erb`這個檔案做為套用的layout了。
 
 
 ##Partials
