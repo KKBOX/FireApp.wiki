@@ -6,6 +6,8 @@ We have put some Compass extensions into Fire.app:
 * Compass (builtin in Compass)
 * 960 Grid Sytem
 * HTML5 Boilerplate
+* Zurb Foundation
+* Susy
 
 There are two ways to add more 3rd party extensions.
 
