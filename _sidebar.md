@@ -12,3 +12,4 @@
 - [[Build Project]]
 - [[Deploy To Heroku]]
 - [[FAQ]]
+- [[CHANGELOG]]

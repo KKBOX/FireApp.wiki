@@ -116,4 +116,4 @@ Licensed under GPL v2.
 
 ----
 
-* [[CHANGELOG]], [[HTTPServlet Handler Example]]
+[[HTTPServlet Handler Example]]
