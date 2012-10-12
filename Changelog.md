@@ -1,6 +1,6 @@
 ### LATEST:
 
-### 1.5:
+### 1.5: 2012-10-12
 
 * [FIX] Various path issue (whitespace, [, ...)
 * [FIX] Notifications steal focus (windows only)
