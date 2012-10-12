@@ -1,5 +1,21 @@
 ### LATEST:
 
+### 1.5:
+
+* [FIX] various path issue (whitespace, [, ...)
+* [FIX] notifications steal focus (windows only)
+* [FIX] JVM stack size issue #59
+* [FIX] build project directory issue #54
+* [UPDATE] Use Susy 1.0.1
+* [UPDATE] Use Zurb Foundation 3.1.1
+* [UPDATE] Ues bootstrap-sass 2.1.0
+* [UPADTE] Use Karmdown 0.14
+* [UPDATE] Use SWT 4.2
+* [ADD] Liquid support (use `.html.liquid` filename)
+* [ADD] "Open Extensions Folder" menu item, so you do not have to use command line to add 3rd party extensions
+
+
+
 ### 1.4: 2012-08-17
 
 * [ADD] built-in [Susy](http://susy.oddbird.net/) support
