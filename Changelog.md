@@ -2,14 +2,14 @@
 
 ### 1.5:
 
-* [FIX] various path issue (whitespace, [, ...)
-* [FIX] notifications steal focus (windows only)
+* [FIX] Various path issue (whitespace, [, ...)
+* [FIX] Notifications steal focus (windows only)
 * [FIX] JVM stack size issue #59
-* [FIX] build project directory issue #54
+* [FIX] Build project directory issue #54
 * [UPDATE] Use bootstrap-sass 2.1.0.1, Susy 1.0.1, Zurb Foundation 3.1.1
 * [UPADTE] Use Karmdown 0.14
 * [UPDATE] Use SWT 4.2
-* [ADD] Liquid support (use `.html.liquid` filename extension)
+* [ADD] Experimental Liquid support (use `.html.liquid` filename extension)
 * [ADD] "Open Extensions Folder" menu item, so you do not have to use command line to add 3rd party extensions
 * [ADD] Java System Info dialog for debugging purpose
 
