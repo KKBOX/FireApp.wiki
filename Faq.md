@@ -61,7 +61,7 @@ Thank @bueltge https://github.com/handlino/CompassApp/issues/43#issuecomment-330
 * Remove all entries to `['all']`or create an whitelist with your apps. Ex: `['JavaEmbeddedFrame', 'Wine', 'Skype', 'hp-systray', 'scp-dbus-service']`.
 * Restart unity by pressing `Alt` + `F2` and entering: `unity --replace` If you run this from a normal terminal Unity will break when you close that terminal forcing a restart.
 
-### How to use Fire.app on Ubuntu 12.04?
+### How to use Fire.app on Ubuntu 12.04/12.10?
 
 Pretty much the opposite of how you make it work in 11.10
 
