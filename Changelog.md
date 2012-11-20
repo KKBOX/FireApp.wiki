@@ -1,15 +1,15 @@
 ### LATEST:
 
-### 1.6 (not released yet)
+### 1.6 2012-11-20
 
 * [FIX] foo.php.erb will build foo.php
 * [UPDATE] Use Sass 3.2.3
 * [UPDATE] Use bootstrap-sass 2.2.1
-* [UPDATE] Use Zurb Foundation 3.2.3 (not yet)
-* [UPDATE] Use Susy 1.0.3 (not yet)
+* [UPDATE] Use Zurb Foundation 3.2.3
+* [UPDATE] Use Susy 1.0.4
 * [UPDATE] Use JRuby 1.7
 * [ADD] You can watch a project without sass files now
-* [ADD] Retina menubar icon in OS X
+* [ADD] Retina menubar icon in OS X. Special thank @sillyleo to help us fighting with SWT weird issue.
 * [ADD] [create_custom_gems_folder.sh](https://github.com/handlino/FireApp/blob/master/bin/create_custom_gems_folder.sh) for people who want to use custom gem option
 
 ### 1.5: 2012-10-12
