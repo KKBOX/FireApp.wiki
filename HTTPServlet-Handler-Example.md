@@ -1,6 +1,6 @@
 ## Above Fire.app 1.2
 
-1. put [this file](https://gist.github.com/2943448) to `compass_project_path/http_servlet_handler.rb`
+1. Save [this file](https://gist.github.com/2943448) to `http_servlet_handler.rb`, and put it in your project's root folder
 1. create `something.html.php`, write some php code
 1. open `http://127.0.0.1:24680/something.php` you will see the page
 
