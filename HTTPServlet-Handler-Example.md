@@ -1,6 +1,6 @@
 ## Fire.app 1.6 and Above
 
-1. Save [this file](https://gist.github.com/4316564) to `http_servlet_handler.rb`, and put it in your project's root folder
+1. Save [this file](https://gist.github.com/4316999) to `http_servlet_handler.rb`, and put it in your project's root folder
 1. create `something.html.php`, write some php code
 1. open `http://127.0.0.1:24680/something.php` you will see the page
 
