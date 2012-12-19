@@ -227,7 +227,7 @@ helper是一些能夠在樣板語言中使用的函式，能更簡單的達成�
 * zh_lorem_last_name_pinyin
 * zh_lorem_email
 
-大致上用法與英文版本相同，helper名稱最後以"_pinin"結尾者及`zh_lorem_email`都是用拼音取代中文顯示。
+大致上用法與英文版本相同，helper名稱最後以"_pinyin"結尾者及`zh_lorem_email`都是用拼音取代中文顯示。
 
 ##自訂Helper
 
