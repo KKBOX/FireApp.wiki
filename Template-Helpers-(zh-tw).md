@@ -50,8 +50,6 @@ helper是一些能夠在樣板語言中使用的函式，能更簡單的達成�
       <a href="#">Special Discount!!!</a>
     <% end %>
 
-如此一來只有在頁面有特別設定`:title`時才使用指定的title，否則便顯示預設的title。
-
 ##Tag helpers
 
 此類型的helpers在動態產生html內容時很有幫助。
