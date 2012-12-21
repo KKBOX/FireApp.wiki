@@ -13,3 +13,11 @@
 - [[Deploy To Heroku]]
 - [[FAQ]]
 - [[CHANGELOG]]
+
+----
+
+## 中文文件 (Chinese version)
+
+* [[Template Helpers (zh tw)]]
+* [[Templates, Layouts & Partials (zh tw)]]
+
