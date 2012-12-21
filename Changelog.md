@@ -1,5 +1,18 @@
 ### LATEST:
 
+Fixes v1.6 bugs.
+
+* [FIX] unicode file path issues #78, #80, #81
+* [FIX] can not stop watching compass-h5bp or non-compass project #82
+* [FIX] does not kill fsevent process after stop watching project
+* [UPDATE] https://github.com/handlino/FireApp/wiki/HTTPServlet-Handler-Example
+* [UPDATE] JRuby 1.7.1
+* [ADD] `num_of_history` in `.fire-app/config`
+
+**NOTICE** There is still some non-ASCII file path issue in Windows only. Hope JRuby 1.7.2 can really solve this issue. https://github.com/jruby/jruby/issues/453
+
+### 1.7 (skipped)
+
 ### 1.6 2012-11-20
 
 * [FIX] foo.php.erb will build foo.php
