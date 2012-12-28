@@ -154,13 +154,13 @@ helper是一些能夠在樣板語言中使用的函式，能更簡單的達成�
 
 * `html_escape(string)`
 
-可將包含html的字串escape成一般文字，並可簡寫為h。
+可將包含html的字串escape成一般文字，並可簡寫為`h`。
 
 ===
 
 * `json_escape(string)`
 
-可將包含json的字串escape成一般文字，並可簡寫為j。
+可將包含json的字串escape成一般文字，並可簡寫為`j`。
 
 
 ## Lorem Ipsum helpers
@@ -199,7 +199,7 @@ helper是一些能夠在樣板語言中使用的函式，能更簡單的達成�
 
 生成假的email。
 
-* `lorem_image(WidthxHeight)`
+* `lorem_image("WIDTHxHEIGHT")`
 
 利用[http://placehold.it/](http://placehold.it/)的服務產生假圖連結，通常會搭配`image_tag`使用。例如：
 
@@ -210,6 +210,12 @@ helper是一些能夠在樣板語言中使用的函式，能更簡單的達成�
     <img src="http://placehold.it/300x400" />
 
 在頁面中會呈現一個300x400的假圖區塊。
+
+也可以直接使用：
+
+    <img src="lorem_image("300x400")" />
+
+來達成一樣的效果。
 
 
 ###中文假資料helper
@@ -239,12 +245,22 @@ helper是一些能夠在樣板語言中使用的函式，能更簡單的達成�
       end
     end
 
-即可，例如我想製作一個產生喵喵假字的helper，就可以在`view_helpers.rb`裡面定義：
+即可，例如我想製作一個產生假文menu的helper，就可以在`view_helpers.rb`裡面定義：
 
     module ViewHelpers
-      def meow(num)
-          return "meow "*num + "!"
+      def lorem_menu(num)
+        @list = ""
+        (1..num).map do |list|
+          @list += content_tag(:li, link_to(lorem_word, '#'));
+        end
+        return '<ul class="menu">'+@list+'</ul>'
       end
     end
 
-如此一來就可以在樣板中使用`<%= meow(3) %>`來得到`meow meow meow !`的結果了！
+如此一來在樣板中使用`<%= lorem_menu(3) %>`就可以得到以下結果：
+
+    <ul class="menu">
+        <li><a href="#">adipisci</a></li>
+        <li><a href="#">dolor</a></li>
+        <li><a href="#">eum</a></li>
+    </ul>
