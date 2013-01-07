@@ -11,6 +11,7 @@ Fixes lots of file path issues. Downgrade to JRuby 1.6.8.
 * [FIX] Ensure to close log file handler after "stop watching" to fix Windows issue.
 * [UPDATE] https://github.com/handlino/FireApp/wiki/HTTPServlet-Handler-Example
 * [UPDATE] Use Sass 3.2.4
+* [UPDATE] Use bootstrap-sass 2.2.2.0
 * [ADD] `num_of_history` in `.fire-app/config`
 
 ### 1.7 (skipped)
