@@ -1,14 +1,15 @@
 ### LATEST:
 
-Fixes v1.6 bugs.
+### 1.8 2013/01/07
 
-* [FIX] unicode file path issues #78, #80, #81
-* [FIX] can not stop watching compass-h5bp or non-compass project #82
-* [FIX] does not kill fsevent process after stop watching project
-* [FIX] add a short delay after "stop watching" on Windows platform to avoid resource allocation issue.
-* [FIX] ensure to close log file handler after "stop watching" to fix Windows issue.
+Fixes lots of file path issues. Downgrade to JRuby 1.6.8.
+
+* [FIX] Downgrade to JRuby 1.6.8 and solve lots of unicode file path issues #78, #80, #81
+* [FIX] Can not stop watching compass-h5bp or non-compass project #82
+* [FIX] Kill fsevent process after stop watching project
+* [FIX] Add a short delay after "stop watching" on Windows platform to avoid resource allocation issue.
+* [FIX] Ensure to close log file handler after "stop watching" to fix Windows issue.
 * [UPDATE] https://github.com/handlino/FireApp/wiki/HTTPServlet-Handler-Example
-* [UPDATE] Downgrade JRuby to 1.6.8
 * [UPDATE] Use Sass 3.2.4
 * [ADD] `num_of_history` in `.fire-app/config`
 
