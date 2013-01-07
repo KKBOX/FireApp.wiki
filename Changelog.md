@@ -1,6 +1,6 @@
 ### LATEST:
 
-### 1.8 2013/01/07
+### 1.8 2013-01-07
 
 Fixes lots of file path issues. Downgrade to JRuby 1.6.8.
 
