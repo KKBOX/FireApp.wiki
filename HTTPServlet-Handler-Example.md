@@ -11,6 +11,10 @@ class PHPHandler
   end  
 
   def call(env) 
+    if env["PATH_INFO"] =~ /\/$/
+      env["PATH_INFO"] += "index.php"
+    end
+
     if env["PATH_INFO"] =~ /\.php$/
       php_path =  env["PATH_INFO"][1..-1]
       body = %x{php #{php_path}}
