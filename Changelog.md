@@ -1,5 +1,19 @@
 ### LATEST:
 
+### 1.9 2013-02-27
+
+* [UPDATE] Sass 3.2.6
+* [UPDATE] Compass 0.13.alpha.2
+* [UPDATE] bootstrap-sass 2.3.0
+* [UPDATE] zurb-foundation 3.2.5
+* [UPDATE] susy 1.0.5
+* [UPDATE] sassy-math 1.5, modular-scale 1.0.6, eventmachine 1.0.0, chunky_png 1.2.7
+* [UPDATE] Use Listen instead of FSSM to monitor file changes
+* [UPDATE] Use NodeJS instead of OS built-in JavaScript engine to compile CoffeeScript in Windows 
+* [UPDATE] stylesheet_link_tag, javascript_include_tag, image_tag respect the settings (css_dir, images_dir, javascripts_dir) in config.rb
+* [FIX] media attributes in stylesheet_link_tag
+* [ADD] deploy project feature with https://github.com/handlino/FireApp/tree/master/hosting_server
+
 ### 1.8 2013-01-07
 
 Fixes lots of file path issues. Downgrade to JRuby 1.6.8.
