@@ -13,6 +13,7 @@
 * [UPDATE] stylesheet_link_tag, javascript_include_tag, image_tag respect the settings (css_dir, images_dir, javascripts_dir) in config.rb
 * [FIX] media attributes in stylesheet_link_tag
 * [ADD] deploy project feature with https://github.com/handlino/FireApp/tree/master/hosting_server
+* [ADD] You can run `jruby src/main.rb` to test Fire.app now. Previously you need to compile jar file first.
 
 ### 1.8 2013-01-07
 
