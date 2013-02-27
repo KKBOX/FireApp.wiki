@@ -2,16 +2,14 @@
 
 ### 1.9 2013-02-27
 
-* [UPDATE] Sass 3.2.6
-* [UPDATE] Compass 0.13.alpha.2
-* [UPDATE] bootstrap-sass 2.3.0
-* [UPDATE] zurb-foundation 3.2.5
-* [UPDATE] susy 1.0.5
-* [UPDATE] sassy-math 1.5, modular-scale 1.0.6, eventmachine 1.0.0, chunky_png 1.2.7
+* [UPDATE] Use Sass 3.2.6, Compass 0.13.alpha.2
+* [UPDATE] Use bootstrap-sass 2.3.0, zurb-foundation 3.2.5, susy 1.0.5 #101
+* [UPDATE] Use libraries: sassy-math 1.5, modular-scale 1.0.6, eventmachine 1.0.0, chunky_png 1.2.7
 * [UPDATE] Use Listen instead of FSSM to monitor file changes
 * [UPDATE] Use NodeJS instead of OS built-in JavaScript engine to compile CoffeeScript in Windows 
-* [UPDATE] stylesheet_link_tag, javascript_include_tag, image_tag respect the settings (css_dir, images_dir, javascripts_dir) in config.rb
-* [FIX] media attributes in stylesheet_link_tag
+* [UPDATE] `stylesheet_link_tag`, `javascript_include_tag`, `image_tag` read the settings (css_dir, images_dir, javascripts_dir) in config.rb #98
+* [FIX] media attributes in stylesheet_link_tag #76
+* [ADD] CoffeeScript option in config.rb like `fireapp_coffeescript_options={ :bare => true }` [#96](https://github.com/handlino/FireApp/issues/96)
 * [ADD] deploy project feature with https://github.com/handlino/FireApp/tree/master/hosting_server
 * [ADD] You can run `jruby src/main.rb` to test Fire.app now. Previously you need to compile jar file first.
 
