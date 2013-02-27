@@ -7,9 +7,9 @@
 * [UPDATE] Libraries: sassy-math 1.5, modular-scale 1.0.6, eventmachine 1.0.0, 
 * [UPDATE] Use Listen instead of FSSM to monitor file changes
 * [UPDATE] Use [NodeJS binary](https://github.com/handlino/FireApp/tree/master/lib/nodejs) instead of OS built-in JavaScript engine to compile CoffeeScript in Windows 
-* [UPDATE] `stylesheet_link_tag`, `javascript_include_tag`, `image_tag` read the settings (`css_dir`, `images_dir`, `javascripts_dir`) in config.rb [#98](https://github.com/handlino/FireApp/issues/98)
-* [FIX] media attributes in stylesheet_link_tag [#76](https://github.com/handlino/FireApp/issues/76)
-* [ADD] CoffeeScript option in config.rb like `fireapp_coffeescript_options={ :bare => true }` [#96](https://github.com/handlino/FireApp/issues/96)
+* [UPDATE] `stylesheet_link_tag`, `javascript_include_tag`, `image_tag` read the settings (`css_dir`, `images_dir`, `javascripts_dir`) in `config.rb` [#98](https://github.com/handlino/FireApp/issues/98)
+* [FIX] media attributes in `stylesheet_link_tag` [#76](https://github.com/handlino/FireApp/issues/76)
+* [ADD] You can set CoffeeScript bare option by adding `fireapp_coffeescript_options={ :bare => true }` in `config.rb` [#96](https://github.com/handlino/FireApp/issues/96)
 * [ADD] deploy project feature with https://github.com/handlino/FireApp/tree/master/hosting_server
 * [ADD] You can run `jruby src/main.rb` to test Fire.app now. Previously you need to compile jar file first.
 
