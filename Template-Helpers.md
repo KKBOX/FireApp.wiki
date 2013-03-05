@@ -174,8 +174,8 @@ Fire.app also comes with some helpers to make filler texts and images. The idea 
     lorem_paragraphs(argument)
     lorem_date                    # returns "ddd mmm dd, yyyy"
     lorem_date.to_date            # returns "yyyy-mm-dd"
-    lorem_name
-    lorem_first_name              # returns full name
+    lorem_name                    # returns full name
+    lorem_first_name
     lorem_last_name
     lorem_image("WIDTHxHEIGHT")   # returns a lorem image url
 
