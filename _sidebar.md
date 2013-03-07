@@ -21,3 +21,8 @@
 * [[Template Helpers (zh tw)]]
 * [[Templates, Layouts & Partials (zh tw)]]
 
+----
+
+## 日本語ドキュメント (Japanese version)
+
+* [[Fire.app-紹介]]
