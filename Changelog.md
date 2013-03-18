@@ -1,5 +1,13 @@
 ### LATEST:
 
+### 1.10 2013-03-18
+
+* [FIX] watching related issue
+* [FIX] log file #142
+* [UPDATE] Use Sass 3.2.7
+* [UPDATE] Use eventmachine 1.0.1, em-websocket 0.5
+* [UPDATE] Use bootstrap-sass 2.3.1, zurb-foundation 4.0.8
+
 ### 1.9 2013-02-27
 
 * [UPDATE] Use Sass 3.2.6, Compass 0.13.alpha.2, chunky_png 1.2.7
