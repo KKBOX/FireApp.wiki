@@ -18,6 +18,7 @@
 
 ## 中文文件 (Chinese version)
 
+* [[Fire.app-使用說明]]
 * [[Template Helpers (zh tw)]]
 * [[Templates, Layouts & Partials (zh tw)]]
 
