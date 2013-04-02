@@ -181,7 +181,12 @@ helper是一些能夠在樣板語言中使用的函式，能更簡單的達成�
 
 * `lorem_date`
 
-可以生成假的日期，格式為`ddd mmm dd, yyyy`。亦可使用`lorem_date.to_date`取得`yyyy-mm-dd`的格式。
+可以生成假的日期，格式為`ddd mmm dd, yyyy`。亦可使用`lorem_date.to_date`取得`yyyy-mm-dd`的格式。  
+亦可傳入參數：
+
+    lorem_date("%Y/%m/%d", 2011..2013)
+
+會回傳介於 2011 年和 2013 年間的假日期
 
 * `lorem_name`
 
