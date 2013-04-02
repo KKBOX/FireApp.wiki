@@ -173,6 +173,7 @@ Fire.app also comes with some helpers to make filler texts and images. The idea 
     lorem_paragraph
     lorem_paragraphs(argument)
     lorem_date                    # returns "ddd mmm dd, yyyy"
+    lorem_date("%Y/%m/%d", 2011..2013) # returns "yyyy/mm/dd". Year must be in between 2011 to 2013. 
     lorem_date.to_date            # returns "yyyy-mm-dd"
     lorem_name                    # returns full name
     lorem_first_name
