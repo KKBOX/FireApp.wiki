@@ -292,18 +292,19 @@ JavaScriptをインクルード。
 ### ダミーテキストヘルパー
 Fire.app は [Frank](https://github.com/blahed/frank) と [Middleman](http://middlemanapp.com/) の影響を受けて、ダミーテキストヘルパーも提供しています。
 
-    lorem_word                    # 1 文字を返す
-    lorem_words(argument)         # 括弧中指定数量の文字を返す
+    lorem_word                    　　　　# 1 文字を返す
+    lorem_words(argument)         　　　　# 括弧中指定数量の文字を返す
     lorem_sentence
     lorem_sentences(argument)
     lorem_paragraph
     lorem_paragraphs(argument)
-    lorem_date                    # "ddd mmm dd, yyyy"
-    lorem_date.to_date            # "yyyy-mm-dd"
+    lorem_date                    　　　　# "ddd mmm dd, yyyy"
+    lorem_date("%Y/%m/%d", 2011..2013) 　# 2011~2013間の日付を "yyyy/mm/dd" で返す
+    lorem_date.to_date            　　　　# "yyyy-mm-dd"
     lorem_name
     lorem_first_name
     lorem_last_name
-    lorem_image("WIDTHxHEIGHT")   # ダミーイメージの urlを返す
+    lorem_image("WIDTHxHEIGHT")         # ダミーイメージの urlを返す
 
 `lorem_image("WIDTHxHEIGHT")` は `http://placehold.it/` を利用して、ダミーイメージを作成します。よく　`image_tag` と一緒に使用します。
 
