@@ -1,5 +1,11 @@
 ### LATEST:
 
+### 1.11 2013-04-30
+
+* [ADD] experimental Jade support via http_servlet_handler mechanism #118
+* [FIX] support Application Indicator on Ubuntu 13.04+ #121, #128
+* [FIX] crashing issue #126, #127
+
 ### 1.10 2013-03-18
 
 * [FIX] watching related issue
