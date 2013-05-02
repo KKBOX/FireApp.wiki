@@ -57,13 +57,17 @@ or [rbenv](https://github.com/sstephenson/rbenv):
     gem install bundler;
     bundle install;
 
+If you get an error like `Could not load OpenSSL`, try this:
+    gem install jruby-openssl;
+    bundle install;
+
 #### Build it
 
     # Available tasks:
-    rake -T;
+    bundle exec rake -T;
 
-    # Compile it, generate th FireApp.app:
-    rake rawr:bundle:app;
+    # Compile it, generate the FireApp.app:
+    bundle exec rake rawr:bundle:app;
 
     # Drag to Applications folder.
     open package/
