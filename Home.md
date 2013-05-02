@@ -49,7 +49,7 @@ For example, installing jRuby 1.6.8 with [rvm](https://rvm.io):
 or [rbenv](https://github.com/sstephenson/rbenv):
 
     echo "jruby-1.6.8" > .rbenv-version;
-    rbenv-install jruby-1.6.8;
+    rbenv install jruby-1.6.8;
     ruby --version;
 
 #### bundler
@@ -84,7 +84,7 @@ For example, installing jRuby 1.6.8 with [rvm](https://rvm.io):
 or [rbenv](https://github.com/sstephenson/rbenv):
 
     echo "jruby-1.6.8" > .rbenv-version;
-    rbenv-install jruby-1.6.8;
+    rbenv install jruby-1.6.8;
     ruby --version;
 
 
