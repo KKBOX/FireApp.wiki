@@ -37,9 +37,9 @@ If you want to build your own copy, you will need [JRuby](http://jruby.org/) and
 
 #### JRuby
 
-For example, installing jRuby 1.6.7 with [rvm](https://rvm.io):
+For example, installing jRuby 1.6.8 with [rvm](https://rvm.io):
 
-    echo "rvm use jruby-1.6.7@fireapp --create --install" > .rvmrc;
+    echo "rvm use jruby-1.6.8@fireapp --create --install" > .rvmrc;
     # rvm will try to install jRuby now
     cd .
 
@@ -48,8 +48,8 @@ For example, installing jRuby 1.6.7 with [rvm](https://rvm.io):
 
 or [rbenv](https://github.com/sstephenson/rbenv):
 
-    echo "jruby-1.6.7" > .rbenv-version;
-    rbenv-install jruby-1.6.7;
+    echo "jruby-1.6.8" > .rbenv-version;
+    rbenv-install jruby-1.6.8;
     ruby --version;
 
 #### bundler
@@ -72,9 +72,9 @@ or [rbenv](https://github.com/sstephenson/rbenv):
 
 #### JRuby
 
-For example, installing jRuby 1.6.7 with [rvm](https://rvm.io):
+For example, installing jRuby 1.6.8 with [rvm](https://rvm.io):
 
-    echo "rvm use jruby-1.6.7@fireapp --create --install" > .rvmrc;
+    echo "rvm use jruby-1.6.8@fireapp --create --install" > .rvmrc;
     # rvm will try to install jRuby now
     cd .
 
@@ -83,8 +83,8 @@ For example, installing jRuby 1.6.7 with [rvm](https://rvm.io):
 
 or [rbenv](https://github.com/sstephenson/rbenv):
 
-    echo "jruby-1.6.7" > .rbenv-version;
-    rbenv-install jruby-1.6.7;
+    echo "jruby-1.6.8" > .rbenv-version;
+    rbenv-install jruby-1.6.8;
     ruby --version;
 
 
