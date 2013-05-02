@@ -58,6 +58,7 @@ or [rbenv](https://github.com/sstephenson/rbenv):
     bundle install;
 
 If you get an error like `Could not load OpenSSL`, try this:
+
     gem install jruby-openssl;
     bundle install;
 
