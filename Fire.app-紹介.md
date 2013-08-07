@@ -33,7 +33,20 @@ Fire.app で作ったプロジェクトは、ビルドして静的サイト（st
 
 ## テンプレート
 
-Fire.app は様々なテンプレート言語を提供して、 HTML 開発をシンプルにします。でも、もし Fire.app 全ての機能が使いたいなら、 ERB と Haml をお勧めです。 HTML に詳しい方にとって、二つとも簡単に理解出来ます。 Ruby 言語も使えられますので、HTML 中の重複部分を避けられます。例えばこんな HTML：
+Fire.app はいろんなテンプレート言語を提供しています：
+
+* ERB  
+  [http://ruby-doc.org/stdlib-1.9.3/libdoc/erb/rdoc/ERB.html](http://ruby-doc.org/stdlib-1.9.3/libdoc/erb/rdoc/ERB.html)
+* Markdown (Kramdown)  
+  [http://kramdown.rubyforge.org/](http://kramdown.rubyforge.org/)
+* Slim  
+  [http://slim-lang.com/](http://slim-lang.com/)
+* Haml  
+  [http://haml.info/](http://haml.info/)
+* Liquid  
+  [http://liquidmarkup.org/](http://liquidmarkup.org/)
+
+テンプレート言語を使用すれば　HTML 開発はシンプルになります。でも、もし Fire.app 全ての機能が使いたいなら、 ERB と Haml をお勧めです。 HTML に詳しい方にとって、二つとも簡単に理解出来ます。 Ruby 言語も使えられますので、HTML 中の重複部分を避けられます。例えばこんな HTML：
 
     <h1>sample list</h1>
     <ul>
