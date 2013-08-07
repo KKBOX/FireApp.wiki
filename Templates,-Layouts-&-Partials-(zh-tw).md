@@ -1,6 +1,19 @@
 #Templates, Layouts & Partials
 
-透過Fire.app能夠使用如ERB、Haml和Markdown等template languages，讓建立HTML變得更簡單。
+Fire.app 目前支援以下 template languages：
+
+* ERB  
+  [http://ruby-doc.org/stdlib-1.9.3/libdoc/erb/rdoc/ERB.html](http://ruby-doc.org/stdlib-1.9.3/libdoc/erb/rdoc/ERB.html)
+* Markdown (Kramdown)  
+  [http://kramdown.rubyforge.org/](http://kramdown.rubyforge.org/)
+* Slim  
+  [http://slim-lang.com/](http://slim-lang.com/)
+* Haml  
+  [http://haml.info/](http://haml.info/)
+* Liquid  
+  [http://liquidmarkup.org/](http://liquidmarkup.org/)
+
+使用 template languages 能讓建立HTML變得更簡單。
 除此之外還能套用layout及使用partial，有效簡化建置網站prototype時繁雜而高重複性的部份。
 
 ##Templates
