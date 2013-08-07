@@ -2,7 +2,20 @@ Fire.app provides many template languages to simplify HTML development. Template
 
 ##Templates
 
-Fire.app supports many template languages like ERB, Haml, Slim and Markdown. We recommend the ERB or Haml to best utilize Fire.app's features including layouts, partials and template helpers. Those good with HTML will find ERB and Haml are easy to get familiar with. Particularly, ERB (HTML with embedded Ruby) supports plain HTML and Ruby code for handling duplicate HTML parts. For example: 
+Fire.app supports many template languages:
+
+* ERB  
+  [http://ruby-doc.org/stdlib-1.9.3/libdoc/erb/rdoc/ERB.html](http://ruby-doc.org/stdlib-1.9.3/libdoc/erb/rdoc/ERB.html)
+* Markdown (Kramdown)  
+  [http://kramdown.rubyforge.org/](http://kramdown.rubyforge.org/)
+* Slim  
+  [http://slim-lang.com/](http://slim-lang.com/)
+* Haml  
+  [http://haml.info/](http://haml.info/)
+* Liquid  
+  [http://liquidmarkup.org/](http://liquidmarkup.org/)
+
+We recommend the ERB or Haml to best utilize Fire.app's features including layouts, partials and template helpers. Those good with HTML will find ERB and Haml are easy to get familiar with. Particularly, ERB (HTML with embedded Ruby) supports plain HTML and Ruby code for handling duplicate HTML parts. For example: 
 
 HTML:
 
@@ -121,4 +134,3 @@ Put file `_layout.html.erb` in the same folder:
     </html>
     
 Please note, when using a render statement with a partial file, there is no need to include an underscore or file name extension. 
-
