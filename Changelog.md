@@ -1,5 +1,7 @@
 ### LATEST:
 
+### 1.12 2013-08-13
+
 <img src="assets/change-options.png" width="480">
 
 * [ADD] The interface to change options is redesigned
