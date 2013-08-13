@@ -1,5 +1,25 @@
 ### LATEST:
 
+* [ADD] New build option: Minify JavaScript (UglifyJS)
+* [ADD] New build option: Report (ON by default) #146
+* [ADD] Support `content_for` in slim template
+* [ADD] Support LiveScript
+* [ADD] Support OS X 10.8 Notification, also fix #93
+* [UPDATE] The interface to change options is redesigned
+
+  <img src="assets/change-options.png" width="480">
+
+* [UPDATE] Fire.app now tells you the version number of extensions
+* [UPDATE] Use Sass 3.2.10
+* [UPDATE] Use susy 1.0.9, zurb-foundation 4.3.1, html5-boilerplate 2.1.0, h5bp 0.1.1, bootstrap-sass 2.3.2.1
+* [UPDATE] Use slim 2.0.0 , haml 4.0.3
+* [UPDATE] Use SWT 4.3
+* [UPDATE] Use tilt 1.4.1, temple 0.6.5
+* [UPDATE] All platforms use NodeJS compiler to compile CoffeeScript/LiveScript
+* [UPDATE] Always disable line_comments option in build result #149
+* [FIX] build_ignore option #141, #169
+* [FIX] IP binding issue #152
+
 ### 1.11 2013-04-30
 
 * [ADD] experimental Jade support via http_servlet_handler mechanism #118
