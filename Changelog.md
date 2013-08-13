@@ -19,6 +19,8 @@
 * [UPDATE] Always disable line_comments option in build result #149
 * [FIX] build_ignore option #141, #169
 * [FIX] IP binding issue #152
+* Thank @Aaron3 for the ideas on JavaScript minify
+* Thank @mikko-h for the MIME types support
 
 ### 1.11 2013-04-30
 
