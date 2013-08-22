@@ -240,6 +240,23 @@ helper是一些能夠在樣板語言中使用的函式，能更簡單的達成�
 
 大致上用法與英文版本相同，helper名稱最後以"_pinyin"結尾者及`zh_lorem_email`都是用拼音取代中文顯示。
 
+### 日文假資料 Helper
+
+除了英文和中文外，也提供日文假資料 Helper 如下：
+
+* jp_lorem_word, jp_lorem_words
+* jp_lorem_sentence, jp_lorem_sentences
+* jp_lorem_paragraph, jp_lorem_paragraphs
+* jp_lorem_name
+* jp_lorem_name_en
+* jp_lorem_first_name
+* jp_lorem_first_name_en
+* jp_lorem_last_name
+* jp_lorem_last_name_en
+* jp_lorem_email
+
+大致用法亦與英文版相同， Helper 名稱最後以 "_en" 結尾者及 jp_lorem_email 都是用拼音取代日文顯示。
+
 ##自訂Helper
 
 如果你有自己的特殊需求，也可以自己定義helper來使用。只要在專案目錄下建立一個檔名為`view_helpers.rb`的檔案，內容格式為：
