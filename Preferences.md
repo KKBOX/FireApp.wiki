@@ -20,7 +20,7 @@ Fire.app supports [Growl](http://growl.info/), and you can decide which types of
 
 ![Preference - Services](assets/preference-services.png)
 
-**Enable Web Server**: If you have enabled this option, Fire.app will start a tiny web server (WEBrick) from your project path. You can open `http://localhost:24680` in your browser, and check your design instantly. 
+**Enable Web Server**: If you have enabled this option, Fire.app will start a tiny web server (WEBrick) from your project path. You can open `http://localhost:24681` in your browser, and check your design instantly. 
 
 **Enable livereload**: Fire.app has builtin livereload support, so you can stop refreshing your browser manually. You have to install browser extensions to make it work. If you have enabled both web server and livereload, you can even use [livereload-js](https://github.com/livereload/livereload-js) feature. BTW, you should definitely check [LiveReload 2](http://livereload.com/).
 
