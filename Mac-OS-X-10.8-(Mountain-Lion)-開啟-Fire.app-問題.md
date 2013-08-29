@@ -10,4 +10,4 @@
 
 ![安全性與隱私](http://fireapp.handlino.com/images/privacy_03.png)
 
-完成修改後即可正常安裝 Fire.app。
+完成修改後即可正常開啟 Fire.app。
