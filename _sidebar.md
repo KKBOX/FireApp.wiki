@@ -22,6 +22,7 @@
 * [[Template Helpers (zh tw)]]
 * [[Templates, Layouts & Partials (zh tw)]]
 * [[Sublime Text 2 的 Autocomplete 設定方式]]
+* [[Mac OS X 10.8 (Mountain Lion) 開啟 Fire.app 問題]]
 
 ----
 
