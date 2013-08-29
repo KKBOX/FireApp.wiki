@@ -11,6 +11,7 @@
 - [[Custom Handlers]]
 - [[Build Project]]
 - [[Deploy To Heroku]]
+- [[Fire.app can't be opened because it is from an unindentified developer on Mac OSX 10.8]]
 - [[FAQ]]
 - [[CHANGELOG]]
 
