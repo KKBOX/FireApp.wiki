@@ -88,7 +88,7 @@ Nesting is also supported as shown here:
 
     <%= content_tag(:div, content_tag(:p, "OOPS!"), :class => "strong", :id => "oops") %>
 
-The code above returns hte following:
+The code above returns the following:
 
     <div id="oops" class="strong">
       <p>OOPS!</p>
