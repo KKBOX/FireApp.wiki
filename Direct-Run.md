@@ -6,7 +6,7 @@ osx:
 
 ```
 java -Dfile.encoding=utf8 -d32 -client -XstartOnFirstThread\
- -Xbootclasspath/a:lib/java/jruby-complete.jar src/main.rb
+ -jar lib/java/jruby-complete.jar src/main.rb
 ```
 
 linux or windows:
