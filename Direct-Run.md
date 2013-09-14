@@ -5,10 +5,10 @@
 osx:
 
 ```
-java -Dfile.encoding=utf8 -d32 -client -XstartOnFirstThread\
- -jar lib/java/jruby-complete.jar src/main.rb
+java -XstartOnFirstThread -jar lib/java/jruby-complete.jar src/main.rb
 ```
 
 linux or windows:
- 
-`java -jar lib/java/jruby-complete.jar src/main.rb`
+```
+java -jar lib/java/jruby-complete.jar src/main.rb
+```
