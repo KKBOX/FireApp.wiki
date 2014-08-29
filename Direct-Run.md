@@ -5,7 +5,7 @@
 osx:
 
 ```
-java  -Dfile.encoding=utf8 -client -Xverify:none -XstartOnFirstThread -Xbootclasspath/a:lib/java/jruby-complete.jar -jar package/jar/fire-app.jar src/main.rb
+java -XstartOnFirstThread -jar lib/java/jruby-complete.jar src/main.rb
 ```
 
 linux or windows:
