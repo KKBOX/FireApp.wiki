@@ -1,5 +1,11 @@
 ### LATEST:
 
+### 1.31.1 2014-09-05
+
+Fire.app v1.13 is broken in Windows. Please use v1.13.1 instead.
+
+* [UPDATE] Downgrade JRuby from 1.7.15 to 1.7.13.
+
 ### 1.13 2014-09-05
 
 Fire.app v1.13 is released with Sass 3.4.1 and Compass 1.0 support, and comes with sourcemap support, favorite project, and more. Please ensure you have Java 7+ installed. Java 6 is not supported.
