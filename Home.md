@@ -9,8 +9,8 @@ Fire.app is written in **Java (JRuby)**, and works in mac, linux and windows.
 
 Fire.app has been tested in:
 
-* Windows: Windows 7/Vista/XP
-* OS X: 10.7 32/64bit, 10.8 32/64bit
+* Windows: Windows 7/8/8.1
+* OS X: 10.8 32/64bit, 10.9 64bit
 * Linux: Arch Linux 32/64bit
 
 Fire.app is written in **Java (JRuby)**, so you must install JRE(Java Runtime Environment) first. If you do not have JRE installed, Fire.app will guide you to install it first.
