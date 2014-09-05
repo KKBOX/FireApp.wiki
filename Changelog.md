@@ -1,5 +1,24 @@
 ### LATEST:
 
+### 1.13 2014-09-05
+
+Fire.app v1.13 is released with Sass 3.4.1 and Compass 1.0 support, and comes with sourcemap support, favorite project, and more. Please ensure you have Java 7+ installed. Java 6 is not supported.
+
+* [ADD] Use OSX native notification instead of outdated Growl
+* [ADD] Sourcemap support
+* [ADD] You can favorite a project now
+* [UPDATE] JRuby 1.7.15
+* [UPDATE] Sass 3.4.1, Compass 1.0.0, Susy 2.1.3
+* [UPDATE] extensions:
+	* bootstrap-sass 3.2.0.1
+	* h5bp 0.1.2
+	* susy 2.1.3
+	* zurb foundation 5.3.0
+* [ADD] sassy-maps 0.4.0, breakpoint 2.5.0, normalize 1.5
+* [FIX] coffeescript unicode issue #154
+* [FIX] .html files are handling correctly when building a project #181, #182
+* It should be much more reliable
+
 ### 1.12 2013-08-13
 
 <img src="assets/change-options.png" width="480">
