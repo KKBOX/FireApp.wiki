@@ -1,6 +1,6 @@
 ### LATEST:
 
-### 1.31.1 2014-09-05
+### 1.13.1 2014-09-05
 
 Fire.app v1.13 is broken in Windows. Please use v1.13.1 instead.
 
