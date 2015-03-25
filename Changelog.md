@@ -1,5 +1,14 @@
 ### LATEST:
 
+* [UPDATE] JRuby 1.7.19 #267, #280
+* [UPDATE] Sass 3.4.13, Compass 1.0.3
+* [FIX] various watch & livereload related issues #243, #262
+* [FIX] native notification on OSX 10.10
+* [FIX] build issues #240, #241, #277
+* [FIX] route issue #196
+* [FIX] reset configuration before creating new project #268
+* [FIX] native notification on OSX 10.10
+* [Experimental] Remote Control for Fire.app, see [RemoteControl-Readme.md](repo/blob/master/RemoteControl-Readme.md)
 ### 1.13.1 2014-09-05
 
 Fire.app v1.13 is broken in Windows. Please use v1.13.1 instead.
