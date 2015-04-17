@@ -1,4 +1,4 @@
-### LATEST:
+### 1.14: 2015-03-18
 
 * [UPDATE] JRuby 1.7.19 #267, #280
 * [UPDATE] Sass 3.4.13, Compass 1.0.3
