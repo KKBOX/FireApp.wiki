@@ -15,16 +15,6 @@ Compass.app works with all application types because it doesn't make any assumpt
 * Build project
 * ...and still more to come
 
-### How do I get this application?
-
-* Buy it from from http://fireapp.kkbox.com/ (10% sales to UMDF). Once you bought it, We will send an email with download links to **your PayPal's email address**. You will also get 1.x updates for free. If you have any problem, please contact us @thefireapp on twitter or fireapp@kkbox.com.
-* If you have contributed to the following open source projects in any form (maintainer/extension author/others), you can mail/tweet us to get a free copy:
-  * [Sass](http://sass-lang.com/)
-  * [Compass](http://compass-style.org/)
-  * [Middleman](http://middlemanapp.com/)
-  * [Serve](http://get-serve.com/)
-* Build it yourself.
-
 ### Can I use other compass extension?
 
 Yes. Please check [[Use Compass Extensions]] section.
